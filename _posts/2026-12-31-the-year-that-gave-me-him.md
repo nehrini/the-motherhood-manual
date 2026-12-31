@@ -29,10 +29,12 @@ If you'd told me at the start of the year how much it would change me, I'm not s
 
 And through all of it, I've had him.
 
-People talk about the gifts a year brings. A new job, a new home, a trip, a milestone. This year brought me the greatest gift I will ever be given. Not wrapped, not planned to the day, not arriving quite the way I imagined. Just him. Exactly who he is.
+People talk about the gifts a year brings. A new job, a new home, a trip, a milestone.
 
 This year brought me the greatest gift I will ever be given.
 {: .pullquote}
+
+Not wrapped, not planned to the day, not arriving quite the way I imagined. Just him. Exactly who he is.
 
 So tonight, I'm not going anywhere. There's no party for us this year, no big night out, no countdown in a crowded room. Just the three of us, and Goldie, in our own little corner of Ireland. Maybe we'll make it to midnight. More likely, we won't.
 
