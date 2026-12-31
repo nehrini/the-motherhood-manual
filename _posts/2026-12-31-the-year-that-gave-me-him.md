@@ -4,8 +4,9 @@ title: "The Year That Gave Me Him"
 subtitle: "Part 25 of The Motherhood Manual: looking back on the year that brought me my greatest gift, and closing it with him in my arms"
 date: 2026-12-31
 part: 25
-image: /assets/images/cover.svg
-image2: /assets/images/cover.svg
+tags: [featured]
+image: /assets/images/cover-sunrise.svg
+image2: /assets/images/cover-sunrise.svg
 og_image: /assets/images/og-the-year-that-gave-me-him.png
 ---
 
